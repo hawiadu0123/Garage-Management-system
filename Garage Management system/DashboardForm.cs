@@ -16,5 +16,10 @@ namespace Garage_Management_system
         {
             InitializeComponent();
         }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
