@@ -68,7 +68,6 @@
             this.lblFooterLeft.TabIndex = 4;
             this.lblFooterLeft.Text = "Service Management Portal";
             this.lblFooterLeft.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblFooterLeft.Click += new System.EventHandler(this.lblFooterLeft_Click);
             // 
             // pnlAccent
             // 
@@ -234,7 +233,6 @@
             this.pnlLeft.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion

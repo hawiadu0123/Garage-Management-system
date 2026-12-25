@@ -1,12 +1,6 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
+using Garage_Management_system.Data;
 
 namespace Garage_Management_system
 {
@@ -15,16 +9,19 @@ namespace Garage_Management_system
         public LoginForm()
         {
             InitializeComponent();
+            this.Load += LoginForm_Load;
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void LoginForm_Load(object sender, EventArgs e)
         {
-
-        }
-
-        private void lblFooterLeft_Click(object sender, EventArgs e)
-        {
-
+            if (Database.TestConnection(out string msg))
+            {
+                MessageBox.Show(msg, "Connection Test", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                MessageBox.Show(msg, "Connection Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }
