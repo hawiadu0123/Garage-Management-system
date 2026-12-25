@@ -1,12 +1,4 @@
-﻿using Garage_Management_system.Data;
-using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System;
 using System.Windows.Forms;
 
 namespace Garage_Management_system
@@ -16,47 +8,17 @@ namespace Garage_Management_system
         public DashboardForm()
         {
             InitializeComponent();
-
+            this.btnCustomers.Click += btnCustomers_Click;
         }
-        
 
-
-private void TestDatabaseConnection()
-    {
-        try
+        private void btnCustomers_Click(object sender, EventArgs e)
         {
-            using (var connection = Database.GetConnection())
+            this.Hide();
+            using (CustomerForm customerForm = new CustomerForm())
             {
-                connection.Open();
-
-                MessageBox.Show(
-                    "Database connected successfully!",
-                    "Connection Test",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-                );
+                customerForm.ShowDialog();
             }
-        }
-        catch (Exception ex)
-        {
-            MessageBox.Show(
-                "Database connection failed: " + ex.Message,
-                "Connection Error",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Error
-            );
-        }
-    }
-
-
-    private void btnLogout_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dgvRecentServices_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
+            this.Show();
         }
     }
 }

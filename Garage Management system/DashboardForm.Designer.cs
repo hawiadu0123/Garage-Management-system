@@ -115,7 +115,6 @@
             this.btnLogout.TabIndex = 8;
             this.btnLogout.Text = "➜] Logout";
             this.btnLogout.UseVisualStyleBackColor = false;
-            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
             // 
             // btnPayments
             // 
@@ -369,7 +368,6 @@
             this.dgvRecentServices.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvRecentServices.Size = new System.Drawing.Size(846, 282);
             this.dgvRecentServices.TabIndex = 1;
-            this.dgvRecentServices.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvRecentServices_CellContentClick);
             // 
             // lblRecentServicesTitle
             // 
